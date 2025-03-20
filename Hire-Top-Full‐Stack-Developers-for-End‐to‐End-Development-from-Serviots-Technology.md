@@ -1,3 +1,5 @@
+![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+
 These days, every large company is searching for Full-Stack Developers with experience.
 
 Every large company pays its full-stack developers enormous compensation. As a result, startups and SMEs are unable to afford Full-Stack Developers.
