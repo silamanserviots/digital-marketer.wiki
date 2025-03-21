@@ -1,3 +1,5 @@
+![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+
 These days, all unicorns and large corporations are creating mobile applications for their clients, whether they use iOS or Android. However, there's a catch: they're maintaining and developing them at high salaries.
 
 Startups and SMEs lack the enormous budgets of giant corporations. Here comes **Serviots Technology**, a thriving, well-known business with offices in India and Dubai as its headquarters. It provides reasonably priced mobile app development services so that startups can eventually grow into industry titans.
