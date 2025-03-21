@@ -1,3 +1,5 @@
+![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+
 At **Serviots Technology**, we recognize that companies of all sizes must adopt efficient DevOps procedures. Our skilled group of DevOps engineers offers a wide range of services aimed at optimizing your development and operational procedures while controlling the expenses of DevOps Services.  We Provide:
 
 1) **Implementing CI/CD Pipelines**: Use tailored pipelines for continuous integration and deployment to automate your software delivery process, lowering errors and accelerating time-to-market.
