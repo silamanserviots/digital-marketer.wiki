@@ -1,4 +1,4 @@
-https://www.serviots.com/serviots-brand-logo.svg
+!https://www.serviots.com/serviots-brand-logo.svg
 
 Developed a user-friendly, scalable, and high-performing website to assist companies in growing their clientele, overcoming commercial obstacles, and entering the Indian and African markets.
 
