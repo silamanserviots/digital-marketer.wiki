@@ -1,0 +1,8 @@
+![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+
+These days, everyone is looking for AI Developers who will create websites and integrate AI into the websites. But there's a catch. When a startup or SME reaches the expert AI Developers, then they shoot up their prices. As the new-age startups don't have surplus money, that's why they bury their idea in graves. But from this moment, startups don't need to worry about money. 
+[Serviots Technology ](https://www.serviots.com/) **comes into the market to help startups develop their dream AI-powered startups at just  per hour (below the industrial charge of $9 per hour).**
+ 
+[Serviots](https://www.serviots.com/) is a leading offshore software development company headquartered in Dubai with an office in Ahmedabad, Gujarat, provides top-notch development services for web, mobile, and enterprise applications. With 10+ years of experience in various industries, they help businesses maximize their return on software investment. They empower businesses with seamless software solutions for digital transformation. **At Serviots, they do three things: Innovate, Develop, and Repeat. They are your one-stop shop for all your development needs.**
+
+So, startups don't need to worry about pricing from this moment on. Visit [Serviots](https://www.serviots.com/) to [hire their 10+ years of AI Developers](https://www.serviots.com/hire-ai-developers) at just $9 per hour and build your dream AI-powered website for your startup.
