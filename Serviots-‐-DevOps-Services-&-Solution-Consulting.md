@@ -8,7 +8,7 @@ Container Orchestration: Increase application scalability and resource efficienc
 3) **Cloud Migration & Optimization**: Move your workloads to the cloud with ease and make your infrastructure more economical.
 Monitoring & Observability: Put in place thorough monitoring tools to see how well your systems are performing and take prompt action to fix problems.
 
-**Why pick Serviots technology?**
+**Why pick Serviots Technology?**
 
 1) **Cost-effective Solutions**: We provide DevOps services of enterprise quality at prices that fit your budget.
 2) **Tailored Approach**: Our consultants adapt DevOps tactics to your unique technical environment and business requirements.
