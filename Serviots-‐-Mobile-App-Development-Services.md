@@ -1,4 +1,4 @@
-![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+![Serviots Logo](https://www.serviots.com/serviots-brand-logo.svg)
 
 These days, all unicorns and large corporations are creating mobile applications for their clients, whether they use iOS or Android. However, there's a catch: they're maintaining and developing them at high salaries.
 
