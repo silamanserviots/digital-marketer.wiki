@@ -1,4 +1,4 @@
-![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+![Serviots Logo](https://www.serviots.com/serviots-brand-logo.svg)
 
 The well-known company **Serviots Technology Private Limited**, with its headquarters in Dubai and an office in India, provides excellent [web development services](https://www.serviots.com/services/web-development) in addition to a wide range of other services like web development, app development, app modernization, dev operations, IoT solutions, IT consulting, and many more. They have over fifty developers who have been validated and have ten years of experience. FinTech, legaltech, e-commerce, healthcare, banking, manufacturing, retail, oil and gas, and many other industries are among the numerous sectors they service.
 
