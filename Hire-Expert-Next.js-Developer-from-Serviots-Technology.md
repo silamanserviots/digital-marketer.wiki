@@ -1,4 +1,4 @@
-![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+![Serviots Logo](https://www.serviots.com/serviots-brand-logo.svg)
 
 In this day and age, every single highly experienced Next.js developer agency is charging skyrocketing prices to make websites. And if you're thinking of hiring a Next.js freelancer, then don't think you'll get it at a reasonable rate. They usually charge $10-$15 per hour. Due to charging high prices, entrepreneurs who are thinking of starting a business are indirectly forced to bury their idea in the grave.
 
