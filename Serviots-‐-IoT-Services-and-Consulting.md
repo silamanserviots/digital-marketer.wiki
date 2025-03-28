@@ -1,4 +1,4 @@
-![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+![Serviots Logo](https://www.serviots.com/serviots-brand-logo.svg)
 
 **Why should homes and other accessories like helmets, seats, and rings be left behind in this smart and digital world when everything is getting smarter and more digital, from smartphones to glasses?**
 
