@@ -1,4 +1,4 @@
-![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+![Serviots Logo](https://www.serviots.com/serviots-brand-logo.svg)
 
 Every business is concentrating on improving their software in the current market. For this reason, software professionals are receiving enormous wages from large corporations. However, startups and SMEs lack the funds necessary to upgrade and improve their software. **Serviots Technology** is able to assist startups and SMEs in this situation.
 
