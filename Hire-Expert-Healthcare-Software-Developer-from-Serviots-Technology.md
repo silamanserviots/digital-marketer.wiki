@@ -1,4 +1,4 @@
-![Serviots Logo](https://www.serviots.com/Whitelogo.svg)
+![Serviots Logo](https://www.serviots.com/serviots-brand-logo.svg)
 
 Nowadays, on one hand, every giant hospital with surplus money is developing its customized and futuristic website from highly experienced healthcare developers, which has high-tech features. On the other hand, startups and SMEs are lacking behind as they don't have surplus money to build high-tech and customized websites to compete with them. 
 
